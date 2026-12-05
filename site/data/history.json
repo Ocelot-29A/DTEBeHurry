@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "metric": "Power Interrupted",
   "source": "https://outage.dteenergy.com/situations.json",
-  "generatedAt": "2026-12-04T11:15:34.080599Z",
+  "generatedAt": "2026-12-05T11:13:29.343643Z",
   "points": [
     {
       "timestamp": "2026-09-04T02:09:59.997000Z",
@@ -23666,6 +23666,14 @@
       "customersAffected": 6,
       "customersWithPower": 2287795,
       "totalCustomers": 2287801,
+      "percentageWithPower": 99.99
+    },
+    {
+      "timestamp": "2026-12-05T11:10:00.008000Z",
+      "value": 0.0013,
+      "customersAffected": 30,
+      "customersWithPower": 2287964,
+      "totalCustomers": 2287994,
       "percentageWithPower": 99.99
     }
   ],
